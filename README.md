@@ -14,9 +14,9 @@ My background in marketing shapes how I approach software. I start with what a b
 
 Seven products deployed to production.
 
-![Selected Works 01–07: BILLY's studio entrance, followed by conceptual artwork for ADORA, Uniwave Go Freight, KIG Holding Marketing CRM, Việt Hàn Âu Hàn Spa, KIG Holding, and Uniwave Logistics.](assets/selected-works/collection.webp)
+![Selected Works 01–07 exhibition catalogue: authentic product interfaces and cleared captures for BILLY, ADORA, Uniwave Go Freight (synthetic demo), KIG Holding Marketing CRM (fictional data), Việt Hàn Âu Hàn Spa, KIG Holding, and Uniwave Logistics.](assets/selected-works/collection.webp)
 
-*BILLY Studio artwork and six conceptual illustrations. [Material credits and provenance](https://github.com/BillNotAGamer/billy-portfolio/blob/c9bbc41f93f74fdf02020b0443eee12a3d849b4c/THIRD_PARTY_NOTICES.md).*
+*Authentic product interfaces and cleared case-study captures across seven flagship products. Uniwave Go Freight and KIG Holding Marketing CRM show synthetic or fictional demonstration records; the KIG brand mark is reused with owner authorization in fictional-data demonstration context. [Material credits and provenance](https://github.com/BillNotAGamer/billy-portfolio/blob/c9bbc41f93f74fdf02020b0443eee12a3d849b4c/THIRD_PARTY_NOTICES.md).*
 
 ### 01 — BILLY · The Museum of Built Worlds
 
